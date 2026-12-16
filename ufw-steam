@@ -8,6 +8,11 @@ title=Steam Remote Play
 description=Ports for Steam RemotePlay and client discovery
 ports=27036/tcp|27031:27036/udp
 
+[SteamVR Streaming]
+title=SteamVR Streaming
+description=Ports for SteamVR streaming (primarily for Steam Frame)
+ports=27036/tcp|27031:27036/udp|10400:10405/udp
+
 [Steam Dedicated or Listen Servers]
 title=Steam Dedicated or Listen Servers
 description=Ports for SRCDS Rcon and gameplay traffic
